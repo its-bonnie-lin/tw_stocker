@@ -1,7 +1,7 @@
 {
   "start_date": "2026-04-22",
   "initial_capital": 200000,
-  "capital": 20049.082369676165,
+  "capital": 20087.949704676168,
   "positions": {
     "3661": {
       "entry": 4230.0,
@@ -9,7 +9,7 @@
       "sl": 3220.5,
       "entry_date": "2026-12-02",
       "shares": 5,
-      "day_count": 7,
+      "day_count": 8,
       "max_hold_days": 20
     },
     "2618": {
@@ -18,7 +18,7 @@
       "sl": 40.385,
       "entry_date": "2026-12-02",
       "shares": 452,
-      "day_count": 7,
+      "day_count": 8,
       "max_hold_days": 20
     },
     "3044": {
@@ -27,7 +27,7 @@
       "sl": 398.4,
       "entry_date": "2026-12-02",
       "shares": 41,
-      "day_count": 7,
+      "day_count": 8,
       "max_hold_days": 20
     },
     "6446": {
@@ -36,7 +36,7 @@
       "sl": 981.75,
       "entry_date": "2026-12-02",
       "shares": 17,
-      "day_count": 7,
+      "day_count": 8,
       "max_hold_days": 20
     },
     "2412": {
@@ -45,16 +45,7 @@
       "sl": 147.125,
       "entry_date": "2026-12-02",
       "shares": 134,
-      "day_count": 7,
-      "max_hold_days": 20
-    },
-    "1303": {
-      "entry": 267.0,
-      "tp": 368.6,
-      "sl": 190.8,
-      "entry_date": "2026-12-02",
-      "shares": 81,
-      "day_count": 7,
+      "day_count": 8,
       "max_hold_days": 20
     },
     "1216": {
@@ -63,7 +54,16 @@
       "sl": 69.81,
       "entry_date": "2026-12-02",
       "shares": 283,
-      "day_count": 7,
+      "day_count": 8,
+      "max_hold_days": 20
+    },
+    "2395": {
+      "entry": 665.0,
+      "tp": 831.4,
+      "sl": 559.45,
+      "entry_date": "2026-12-15",
+      "shares": 23,
+      "day_count": 0,
       "max_hold_days": 20
     }
   },
@@ -427,6 +427,18 @@
       "entry_date": "2026-10-23",
       "exit_date": "2026-11-20",
       "days_held": 20
+    },
+    {
+      "ticker": "1303",
+      "entry": 267.0,
+      "exit": 190.8,
+      "shares": 81,
+      "pnl": -6308.0,
+      "pnl_pct": -28.54,
+      "reason": "SL",
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-15",
+      "days_held": 8
     }
   ],
   "equity_curve": [
@@ -1591,6 +1603,13 @@
       "capital": 20049.0,
       "n_positions": 7,
       "n_closed_today": 0
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 160639.0,
+      "capital": 20088.0,
+      "n_positions": 7,
+      "n_closed_today": 1
     }
   ],
   "daily_signals": [
@@ -3563,6 +3582,18 @@
         "3045",
         "3661",
         "6446"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "tickers": [
+        "3529O",
+        "2395",
+        "3661",
+        "2412",
+        "3045",
+        "1216",
+        "2618"
       ]
     }
   ]
