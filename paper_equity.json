@@ -9,7 +9,7 @@
       "sl": 3220.5,
       "entry_date": "2026-12-02",
       "shares": 5,
-      "day_count": 14,
+      "day_count": 15,
       "max_hold_days": 20
     },
     "2618": {
@@ -18,7 +18,7 @@
       "sl": 40.385,
       "entry_date": "2026-12-02",
       "shares": 452,
-      "day_count": 14,
+      "day_count": 15,
       "max_hold_days": 20
     },
     "3044": {
@@ -27,7 +27,7 @@
       "sl": 398.4,
       "entry_date": "2026-12-02",
       "shares": 41,
-      "day_count": 14,
+      "day_count": 15,
       "max_hold_days": 20
     },
     "6446": {
@@ -36,7 +36,7 @@
       "sl": 981.75,
       "entry_date": "2026-12-02",
       "shares": 17,
-      "day_count": 14,
+      "day_count": 15,
       "max_hold_days": 20
     },
     "2412": {
@@ -45,7 +45,7 @@
       "sl": 147.125,
       "entry_date": "2026-12-02",
       "shares": 134,
-      "day_count": 14,
+      "day_count": 15,
       "max_hold_days": 20
     },
     "1216": {
@@ -54,7 +54,7 @@
       "sl": 69.81,
       "entry_date": "2026-12-02",
       "shares": 283,
-      "day_count": 14,
+      "day_count": 15,
       "max_hold_days": 20
     }
   },
@@ -1652,6 +1652,13 @@
     {
       "date": "2026-12-24",
       "equity": 169382.0,
+      "capital": 39120.0,
+      "n_positions": 6,
+      "n_closed_today": 0
+    },
+    {
+      "date": "2026-12-25",
+      "equity": 169169.0,
       "capital": 39120.0,
       "n_positions": 6,
       "n_closed_today": 0
@@ -3710,6 +3717,18 @@
         "1519",
         "2379",
         "3036"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "tickers": [
+        "3529O",
+        "6285",
+        "2395",
+        "1519",
+        "3036",
+        "6446",
+        "2379"
       ]
     }
   ]
