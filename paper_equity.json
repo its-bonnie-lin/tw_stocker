@@ -1,63 +1,8 @@
 {
   "start_date": "2026-04-22",
   "initial_capital": 200000,
-  "capital": 39120.13690467617,
-  "positions": {
-    "3661": {
-      "entry": 4230.0,
-      "tp": 5576.0,
-      "sl": 3220.5,
-      "entry_date": "2026-12-02",
-      "shares": 5,
-      "day_count": 19,
-      "max_hold_days": 20
-    },
-    "2618": {
-      "entry": 47.9,
-      "tp": 57.92,
-      "sl": 40.385,
-      "entry_date": "2026-12-02",
-      "shares": 452,
-      "day_count": 19,
-      "max_hold_days": 20
-    },
-    "3044": {
-      "entry": 528.0,
-      "tp": 700.8,
-      "sl": 398.4,
-      "entry_date": "2026-12-02",
-      "shares": 41,
-      "day_count": 19,
-      "max_hold_days": 20
-    },
-    "6446": {
-      "entry": 1260.0,
-      "tp": 1631.0,
-      "sl": 981.75,
-      "entry_date": "2026-12-02",
-      "shares": 17,
-      "day_count": 19,
-      "max_hold_days": 20
-    },
-    "2412": {
-      "entry": 162.5,
-      "tp": 183.0,
-      "sl": 147.125,
-      "entry_date": "2026-12-02",
-      "shares": 134,
-      "day_count": 19,
-      "max_hold_days": 20
-    },
-    "1216": {
-      "entry": 77.7,
-      "tp": 88.22,
-      "sl": 69.81,
-      "entry_date": "2026-12-02",
-      "shares": 283,
-      "day_count": 19,
-      "max_hold_days": 20
-    }
-  },
+  "capital": 170983.07726773614,
+  "positions": {},
   "closed_trades": [
     {
       "ticker": "3037",
@@ -442,6 +387,78 @@
       "entry_date": "2026-12-15",
       "exit_date": "2026-12-22",
       "days_held": 4
+    },
+    {
+      "ticker": "3661",
+      "entry": 4230.0,
+      "exit": 3965.0,
+      "shares": 5,
+      "pnl": -1484.0,
+      "pnl_pct": -6.26,
+      "reason": "TIME",
+      "entry_date": "2026-12-02",
+      "exit_date": "2027-01-01",
+      "days_held": 20
+    },
+    {
+      "ticker": "2618",
+      "entry": 47.9,
+      "exit": 48.79999923706055,
+      "shares": 452,
+      "pnl": 235.0,
+      "pnl_pct": 1.88,
+      "reason": "TIME",
+      "entry_date": "2026-12-02",
+      "exit_date": "2027-01-01",
+      "days_held": 20
+    },
+    {
+      "ticker": "3044",
+      "entry": 528.0,
+      "exit": 499.5,
+      "shares": 41,
+      "pnl": -1332.0,
+      "pnl_pct": -5.4,
+      "reason": "TIME",
+      "entry_date": "2026-12-02",
+      "exit_date": "2027-01-01",
+      "days_held": 20
+    },
+    {
+      "ticker": "6446",
+      "entry": 1260.0,
+      "exit": 1445.0,
+      "shares": 17,
+      "pnl": 2960.0,
+      "pnl_pct": 14.68,
+      "reason": "TIME",
+      "entry_date": "2026-12-02",
+      "exit_date": "2027-01-01",
+      "days_held": 20
+    },
+    {
+      "ticker": "2412",
+      "entry": 162.5,
+      "exit": 174.5,
+      "shares": 134,
+      "pnl": 1428.0,
+      "pnl_pct": 7.38,
+      "reason": "TIME",
+      "entry_date": "2026-12-02",
+      "exit_date": "2027-01-01",
+      "days_held": 20
+    },
+    {
+      "ticker": "1216",
+      "entry": 77.7,
+      "exit": 78.69999694824219,
+      "shares": 283,
+      "pnl": 109.0,
+      "pnl_pct": 1.29,
+      "reason": "TIME",
+      "entry_date": "2026-12-02",
+      "exit_date": "2027-01-01",
+      "days_held": 20
     }
   ],
   "equity_curve": [
@@ -1690,6 +1707,13 @@
       "capital": 39120.0,
       "n_positions": 6,
       "n_closed_today": 0
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 170983.0,
+      "capital": 170983.0,
+      "n_positions": 0,
+      "n_closed_today": 6
     }
   ],
   "daily_signals": [
@@ -3804,6 +3828,18 @@
         "2379",
         "1519",
         "3036",
+        "6446"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "tickers": [
+        "3529O",
+        "6285",
+        "2379",
+        "2395",
+        "1519",
+        "2345",
         "6446"
       ]
     }
